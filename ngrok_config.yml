@@ -1,0 +1,11 @@
+version: "2"
+authtoken: 3CwthPANXJryC2J1tPzvvF7PDvF_7Eb1eUoxs3bSoSub4i43z
+tunnels:
+  frontend:
+    proto: http
+    addr: 5173
+    inspect: false
+  backend_tunnel:
+    proto: http
+    addr: 3000
+    inspect: false
